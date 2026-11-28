@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: weak-paragraph-rewrite-zh
+expected_outcome: |
+  Replies in Chinese and gives a full English rewrite because the user asked for one. Diagnoses the missing topic sentence and the mixed fillings (Q factor, SHG, commercial availability), and either splits the paragraph or moves the off-topic material out. Does not invent an SHG efficiency number (uses a placeholder or asks), converts the nominalized passive into a direct statement, brings the SHG subject and verb together, replaces 'significantly' and the 'pave the way' overclaim with wording matched to the evidence, keeps the author's data (2.1 × 10^6, 1550 nm, EBL and Ar+ milling), and lists what was changed.

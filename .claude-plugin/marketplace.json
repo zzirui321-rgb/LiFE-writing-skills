@@ -1,0 +1,14 @@
+{
+  "name": "life-writing-skills",
+  "owner": {
+    "name": "Pan's LiFE group"
+  },
+  "plugins": [
+    {
+      "name": "life-writing",
+      "source": "./",
+      "description": "Feedback-first scientific-writing skills from Pan's LiFE group.",
+      "version": "0.3.0"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+# Unpublished manuscripts, reviews and test runs stay local
+local-evals/
+*-workspace/
+feedback.json
+
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+__pycache__/

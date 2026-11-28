@@ -1,0 +1,28 @@
+{
+  "name": "life-writing",
+  "version": "0.3.0",
+  "description": "Feedback-first scientific-writing skills from Pan's LiFE group (ShanghaiTech): paragraph feedback (paragraph hamburger), literature maps for introductions, whole-paper skeletons, figure plans, and revision with point-by-point reviewer responses.",
+  "author": {
+    "name": "Pan's LiFE group (Light interaction with Free Electron), ShanghaiTech University",
+    "url": "https://life-group.cn"
+  },
+  "license": "CC-BY-4.0",
+  "keywords": [
+    "scientific writing",
+    "academic writing",
+    "physics",
+    "optics",
+    "paragraph",
+    "topic sentence",
+    "literature review",
+    "introduction",
+    "paper structure",
+    "figures",
+    "peer review",
+    "response letter",
+    "cover letter",
+    "revision"
+  ],
+  "homepage": "https://life-group.cn",
+  "repository": "https://github.com/zzirui321-rgb/life-writing-skills"
+}

@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: listing-intro-zh
+expected_outcome: |
+  Replies in Chinese. Diagnoses the listing pattern (neutral verbs, bulk brackets, citations with no role), says the gap 'efficiency is still low' is vague and does not say why or which limit, notes that the linear-metasurface clusters do not lead to the question, asks or flags what the closest prior work is (nonlinear quasi-BIC or lithium niobate metasurfaces) as something to check rather than asserting it, gives an S-C-Q-A skeleton using only the user's reference numbers, and invents no papers, authors or results.
